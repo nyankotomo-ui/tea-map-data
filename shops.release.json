@@ -1563,35 +1563,6 @@
     "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
   },
   {
-    "shop_id": "TSM-056",
-    "canonical_name": "スリランカ紅茶専門店 セイロンドロップ",
-    "brand_name": null,
-    "branch_name": null,
-    "prefecture": "Tokyo",
-    "municipality": "千代田区・西神田",
-    "area_label": "西神田",
-    "address": "東京都千代田区西神田2-8-9 立川Aビル1F",
-    "business_status": "active",
-    "venue_type": "tea_shop",
-    "tea_focus": "specialist",
-    "tea_specialty": [],
-    "tea_genre": [
-      "black_tea"
-    ],
-    "tea_leaf_sales": true,
-    "cafe_seating": true,
-    "afternoon_tea": null,
-    "tea_education": null,
-    "tea_production": false,
-    "prepared_tea_service": null,
-    "official_website_url": "https://ceylondrop.com/",
-    "official_instagram_url": null,
-    "latitude": 35.692296,
-    "longitude": 139.754842,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
-  },
-  {
     "shop_id": "TSM-057",
     "canonical_name": "ヘニイズ・テラス",
     "brand_name": null,
