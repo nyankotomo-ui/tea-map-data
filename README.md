@@ -14,7 +14,7 @@
 
 ## 注意 / Notes
 
-- 位置情報は近似です（精度は各店の `coordinate_precision` を参照: address / block / municipality / approximate_legacy_seed）。店舗の正確な位置として扱わないでください（`release.meta.json` の `coordinate_policy` を参照）。
+- 位置情報は近似です（精度は各店の `coordinate_precision` を参照: manual_verified / address / block / municipality / approximate_legacy_seed）。店舗の正確な位置として扱わないでください（`release.meta.json` の `coordinate_policy` を参照）。
 - 住所・URL・営業状況は変わることがあります。お出かけ前に店舗の公式情報をご確認ください。
 - このリポジトリのファイルは自動生成物です。手で編集しないでください。内容の変更は生成元で行います。
 - 一部の座標は、デジタル庁が公開するアドレス・ベース・レジストリ（ABR、試験公開版を含む。PDL1.0）のデータを利用しています。出典: デジタル庁「アドレス・ベース・レジストリ」。
