@@ -1,9 +1,9 @@
 {
   "schema_version": "1.2",
   "release_format_version": "1.0",
-  "data_version": "2026-12-28",
-  "generated_at": "2026-12-28T23:42:17+09:00",
-  "shop_count": 349,
+  "data_version": "2026-12-29",
+  "generated_at": "2026-12-29T20:33:38+09:00",
+  "shop_count": 348,
   "source_workbook": "tea_master_canonical_v1_1_2026-09-30_final_qa.xlsx",
   "source_sheet": "Canonical_Master_100",
   "release_scope": {

@@ -41,7 +41,9 @@
     "venue_type": "tea_room",
     "tea_focus": "tea_focused",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": true,
@@ -421,7 +423,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -448,7 +452,9 @@
     "venue_type": "cafe",
     "tea_focus": "tea_focused",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -650,7 +656,9 @@
     "venue_type": "tea_shop",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -677,7 +685,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -1490,7 +1500,9 @@
     "venue_type": "tea_shop",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": true,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -1604,7 +1616,9 @@
     "venue_type": "tea_shop",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": true,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -1703,33 +1717,6 @@
     "official_instagram_url": null,
     "latitude": 35.671711097,
     "longitude": 139.704215075,
-    "coordinate_precision": "address",
-    "coordinate_source": "geodata:abr_digital_agency:abr_rsdt_dsp"
-  },
-  {
-    "shop_id": "TSM-062",
-    "canonical_name": "THE TEA ROOMS 日本橋三越店",
-    "brand_name": null,
-    "branch_name": null,
-    "prefecture": "Tokyo",
-    "municipality": "中央区・日本橋室町",
-    "area_label": "日本橋室町",
-    "address": "東京都中央区日本橋室町1-4-1 日本橋三越本店本館B1F",
-    "business_status": "active",
-    "venue_type": "tea_room",
-    "tea_focus": "tea_focused",
-    "tea_specialty": [],
-    "tea_genre": [],
-    "tea_leaf_sales": null,
-    "cafe_seating": true,
-    "afternoon_tea": true,
-    "tea_education": null,
-    "tea_production": false,
-    "prepared_tea_service": null,
-    "official_website_url": "https://www.mistore.jp/store/nihombashi/shops/restaurant/thetearooms.html",
-    "official_instagram_url": null,
-    "latitude": 35.685178548,
-    "longitude": 139.772983575,
     "coordinate_precision": "address",
     "coordinate_source": "geodata:abr_digital_agency:abr_rsdt_dsp"
   },
@@ -1860,7 +1847,9 @@
     "venue_type": "cafe",
     "tea_focus": "tea_focused",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -2286,7 +2275,9 @@
     "venue_type": "tea_shop",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": true,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -2342,7 +2333,9 @@
     "venue_type": "cafe",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -2571,7 +2564,9 @@
     "venue_type": "tea_shop",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": true,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -2627,7 +2622,10 @@
     "venue_type": "restaurant",
     "tea_focus": "tea_focused",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea",
+      "japanese_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": true,
@@ -3161,7 +3159,9 @@
     "venue_type": "cafe",
     "tea_focus": "general",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "taiwanese_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -3374,7 +3374,10 @@
       "中国茶",
       "台湾茶"
     ],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea",
+      "chinese_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": true,
@@ -3401,7 +3404,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "japanese_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -3546,7 +3551,9 @@
     "venue_type": "tea_room",
     "tea_focus": "general",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": true,
@@ -3573,7 +3580,9 @@
     "venue_type": "tea_room",
     "tea_focus": "tea_focused",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -3600,7 +3609,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -3627,7 +3638,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -4032,7 +4045,9 @@
     "venue_type": "tea_room",
     "tea_focus": "tea_focused",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -4059,7 +4074,9 @@
     "venue_type": "hotel_lounge",
     "tea_focus": "general",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -4086,7 +4103,9 @@
     "venue_type": "hotel_lounge",
     "tea_focus": "general",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -4495,7 +4514,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "chinese_tea"
+    ],
     "tea_leaf_sales": true,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -4580,7 +4601,9 @@
     "venue_type": "tea_shop",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": true,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -5270,7 +5293,9 @@
     "venue_type": "tea_room",
     "tea_focus": "tea_focused",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": true,
     "cafe_seating": null,
     "afternoon_tea": true,
@@ -5719,7 +5744,10 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea",
+      "chai"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -5746,7 +5774,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -5860,7 +5890,9 @@
     "venue_type": "producer",
     "tea_focus": "general",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "japanese_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -5916,7 +5948,9 @@
     "venue_type": "cafe",
     "tea_focus": "general",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "japanese_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -6001,7 +6035,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -6028,7 +6064,9 @@
     "venue_type": "tea_shop",
     "tea_focus": "general",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "japanese_tea"
+    ],
     "tea_leaf_sales": true,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -6082,7 +6120,9 @@
     "venue_type": "producer",
     "tea_focus": "general",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "japanese_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -6739,7 +6779,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -6940,7 +6982,9 @@
     "venue_type": "tea_room",
     "tea_focus": "general",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "taiwanese_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -6967,7 +7011,9 @@
     "venue_type": "tea_room",
     "tea_focus": "tea_focused",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -7081,7 +7127,9 @@
     "venue_type": "tea_shop",
     "tea_focus": "general",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "herbal"
+    ],
     "tea_leaf_sales": true,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -7166,7 +7214,9 @@
     "venue_type": "tea_room",
     "tea_focus": "tea_focused",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -7835,7 +7885,11 @@
     "venue_type": "tea_room",
     "tea_focus": "tea_focused",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea",
+      "japanese_tea",
+      "chinese_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": true,
     "afternoon_tea": null,
@@ -8650,7 +8704,11 @@
     "venue_type": "tea_shop",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea",
+      "japanese_tea",
+      "herbal"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -8793,7 +8851,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -8820,7 +8880,9 @@
     "venue_type": "tea_room",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
@@ -9052,7 +9114,11 @@
     "venue_type": "tea_shop",
     "tea_focus": "specialist",
     "tea_specialty": [],
-    "tea_genre": [],
+    "tea_genre": [
+      "black_tea",
+      "japanese_tea",
+      "herbal"
+    ],
     "tea_leaf_sales": null,
     "cafe_seating": null,
     "afternoon_tea": null,
