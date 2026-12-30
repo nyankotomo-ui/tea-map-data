@@ -23,10 +23,10 @@
     "prepared_tea_service": null,
     "official_website_url": "http://tea-house-rosemary.jp/",
     "official_instagram_url": null,
-    "latitude": 35.574762,
-    "longitude": 139.656817,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.572996,
+    "longitude": 139.656618,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-002",
@@ -144,10 +144,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.578666,
-    "longitude": 139.557595,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.578577,
+    "longitude": 139.55809,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-006",
@@ -175,10 +175,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.541494,
-    "longitude": 139.518883,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.542043,
+    "longitude": 139.515854,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-007",
@@ -233,10 +233,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.580077,
-    "longitude": 139.559378,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.577662,
+    "longitude": 139.557912,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-009",
@@ -262,10 +262,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.52835,
-    "longitude": 139.698159,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.530998,
+    "longitude": 139.697539,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-010",
@@ -349,10 +349,10 @@
     "prepared_tea_service": true,
     "official_website_url": "https://hfbelx.com/company/store/",
     "official_instagram_url": null,
-    "latitude": 35.574124,
-    "longitude": 139.654297,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.575195,
+    "longitude": 139.65989,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-013",
@@ -376,10 +376,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.514084,
-    "longitude": 139.470388,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.509402,
+    "longitude": 139.47161,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-014",
@@ -405,10 +405,10 @@
     "prepared_tea_service": true,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.540102,
-    "longitude": 139.519699,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.542085,
+    "longitude": 139.515936,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-015",
@@ -638,10 +638,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": "https://www.instagram.com/fushathe_chofu/",
-    "latitude": 35.64873,
-    "longitude": 139.542171,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.653572,
+    "longitude": 139.544604,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-023",
@@ -667,10 +667,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": "https://www.instagram.com/t78.tea",
-    "latitude": 35.755326,
-    "longitude": 139.46572,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.751957,
+    "longitude": 139.472044,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-024",
@@ -696,10 +696,10 @@
     "prepared_tea_service": true,
     "official_website_url": null,
     "official_instagram_url": "https://www.instagram.com/bouquet_tearoom/",
-    "latitude": 35.74704,
-    "longitude": 139.429463,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.736679,
+    "longitude": 139.440909,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-025",
@@ -784,10 +784,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://yoyoya.shop-pro.jp/apps/note/",
     "official_instagram_url": "https://www.instagram.com/yoyoya.yomoyama.teatime/",
-    "latitude": 35.667936,
-    "longitude": 139.474918,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.671681,
+    "longitude": 139.486378,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-029",
@@ -813,10 +813,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://tea-studio-y2.co.jp/",
     "official_instagram_url": null,
-    "latitude": 35.671821,
-    "longitude": 139.479136,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.669755,
+    "longitude": 139.477264,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-030",
@@ -842,10 +842,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://kunitachi-tea-house.owst.jp/",
     "official_instagram_url": null,
-    "latitude": 35.698149,
-    "longitude": 139.446682,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.697288,
+    "longitude": 139.443613,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-031",
@@ -927,10 +927,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.752547,
-    "longitude": 139.385555,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.757115,
+    "longitude": 139.379825,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-034",
@@ -1075,10 +1075,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://www.teahouse-takano.com/",
     "official_instagram_url": null,
-    "latitude": 35.690962,
-    "longitude": 139.753337,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.695498,
+    "longitude": 139.759926,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-039",
@@ -1104,10 +1104,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://a-teafactory.com/",
     "official_instagram_url": null,
-    "latitude": 35.696429,
-    "longitude": 139.751605,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.696887,
+    "longitude": 139.759143,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-040",
@@ -1424,10 +1424,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://premier-feuille.com/",
     "official_instagram_url": "https://www.instagram.com/premier_feuille/",
-    "latitude": 35.746623,
-    "longitude": 139.427469,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.736483,
+    "longitude": 139.437669,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-051",
@@ -1569,10 +1569,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": "https://www.instagram.com/yokou.kanda/",
-    "latitude": 35.695298,
-    "longitude": 139.753677,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.693846,
+    "longitude": 139.764711,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-057",
@@ -1627,10 +1627,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://www.mohini-tea.com/",
     "official_instagram_url": null,
-    "latitude": 35.695416,
-    "longitude": 139.705748,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.686811,
+    "longitude": 139.72407,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-059",
@@ -1685,10 +1685,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://shop.kaguwa.co.jp/",
     "official_instagram_url": null,
-    "latitude": 35.695105,
-    "longitude": 139.702661,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.703395,
+    "longitude": 139.736912,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-061",
@@ -1829,10 +1829,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://meidi-ya-store.com/store_all/ebisu_store/",
     "official_instagram_url": null,
-    "latitude": 35.662287,
-    "longitude": 139.705988,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.642494,
+    "longitude": 139.713782,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-067",
@@ -1968,10 +1968,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://pappelburg.com/",
     "official_instagram_url": null,
-    "latitude": 35.667725,
-    "longitude": 139.317332,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.620561,
+    "longitude": 139.341176,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-072",
@@ -2024,10 +2024,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://mayoor-tea.com/contents/category/about/",
     "official_instagram_url": "https://www.instagram.com/mayoormiyazakidai/",
-    "latitude": 35.589321,
-    "longitude": 139.588696,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.588646,
+    "longitude": 139.592261,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-074",
@@ -2082,10 +2082,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.448899,
-    "longitude": 139.6352,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.449951,
+    "longitude": 139.637795,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-076",
@@ -2111,10 +2111,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": "https://www.instagram.com/sand_glass_motomachi/",
-    "latitude": 35.440117,
-    "longitude": 139.650859,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.440632,
+    "longitude": 139.649076,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-077",
@@ -2170,10 +2170,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://www.enokitei.co.jp/shopinfo/",
     "official_instagram_url": null,
-    "latitude": 35.434868,
-    "longitude": 139.643555,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.437568,
+    "longitude": 139.652026,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-079",
@@ -2199,10 +2199,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.451291,
-    "longitude": 139.639344,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.448301,
+    "longitude": 139.635938,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-080",
@@ -2228,10 +2228,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.442696,
-    "longitude": 139.649271,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.444848,
+    "longitude": 139.649478,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-081",
@@ -2257,10 +2257,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://www.mitsutea.com/",
     "official_instagram_url": "https://www.instagram.com/mitsutea/",
-    "latitude": 35.44051,
-    "longitude": 139.641674,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.43773,
+    "longitude": 139.642451,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-082",
@@ -2344,10 +2344,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": "https://www.instagram.com/caston_kitakamakura/",
-    "latitude": 35.339838,
-    "longitude": 139.546783,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.337995,
+    "longitude": 139.543622,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-085",
@@ -2371,10 +2371,10 @@
     "prepared_tea_service": null,
     "official_website_url": null,
     "official_instagram_url": null,
-    "latitude": 35.317732,
-    "longitude": 139.547007,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.314278,
+    "longitude": 139.546556,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-086",
@@ -2464,35 +2464,6 @@
     "coordinate_source": "geodata:abr_digital_agency:abr_rsdt_dsp"
   },
   {
-    "shop_id": "TSM-089",
-    "canonical_name": "TeaCross",
-    "brand_name": null,
-    "branch_name": null,
-    "prefecture": "Kanagawa",
-    "municipality": "横須賀市・上町",
-    "area_label": "上町",
-    "address": "神奈川県横須賀市上町3-44-12",
-    "business_status": "active",
-    "venue_type": "tea_shop",
-    "tea_focus": "specialist",
-    "tea_specialty": [],
-    "tea_genre": [
-      "black_tea"
-    ],
-    "tea_leaf_sales": null,
-    "cafe_seating": true,
-    "afternoon_tea": null,
-    "tea_education": null,
-    "tea_production": false,
-    "prepared_tea_service": null,
-    "official_website_url": "https://teacross.velvet.jp/",
-    "official_instagram_url": null,
-    "latitude": 35.284598,
-    "longitude": 139.671997,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
-  },
-  {
     "shop_id": "TSM-090",
     "canonical_name": "TE HANDEL platform",
     "brand_name": null,
@@ -2516,10 +2487,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://tehandel.com/pages/te-handel-platform",
     "official_instagram_url": "https://www.instagram.com/tehandel.tanke/",
-    "latitude": 35.305826,
-    "longitude": 139.312347,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.31103,
+    "longitude": 139.313751,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-091",
@@ -2546,10 +2517,10 @@
     "prepared_tea_service": true,
     "official_website_url": "https://www.joshunen.jp/",
     "official_instagram_url": "https://www.instagram.com/joshunen/",
-    "latitude": 35.26461,
-    "longitude": 139.150253,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.247181,
+    "longitude": 139.143731,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-092",
@@ -2575,10 +2546,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://www.hojyoan.com/",
     "official_instagram_url": "https://www.instagram.com/odawara_hojyoan/",
-    "latitude": 35.277819,
-    "longitude": 139.183358,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.279191,
+    "longitude": 139.190836,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-093",
@@ -2604,10 +2575,10 @@
     "prepared_tea_service": null,
     "official_website_url": "https://mittaltearoom.com/",
     "official_instagram_url": null,
-    "latitude": 35.568579,
-    "longitude": 139.372791,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.508983,
+    "longitude": 139.404973,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-096",
@@ -2664,10 +2635,10 @@
     "prepared_tea_service": true,
     "official_website_url": "https://reijitsuchaya.com/access/",
     "official_instagram_url": "https://www.instagram.com/reijitsu_chaya/",
-    "latitude": 35.510279,
-    "longitude": 139.676753,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.506586,
+    "longitude": 139.678912,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-098",
@@ -2694,10 +2665,10 @@
     "prepared_tea_service": true,
     "official_website_url": "https://reijitsuchaya.com/access/",
     "official_instagram_url": "https://www.instagram.com/reijitsu_chaya/",
-    "latitude": 35.527001,
-    "longitude": 139.704169,
-    "coordinate_precision": "approximate_legacy_seed",
-    "coordinate_source": "tea_shop_viewer_app_ui_v0_2"
+    "latitude": 35.529683,
+    "longitude": 139.703819,
+    "coordinate_precision": "manual_verified",
+    "coordinate_source": "manual:gsi_map"
   },
   {
     "shop_id": "TSM-099",
