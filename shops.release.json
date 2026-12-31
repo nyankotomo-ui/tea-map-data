@@ -1546,35 +1546,6 @@
     "coordinate_source": "geodata:abr_digital_agency:abr_rsdt_dsp"
   },
   {
-    "shop_id": "TSM-055",
-    "canonical_name": "和紅茶専門店 余香",
-    "brand_name": null,
-    "branch_name": null,
-    "prefecture": "Tokyo",
-    "municipality": "千代田区・神田錦町",
-    "area_label": "神田錦町",
-    "address": "東京都千代田区神田錦町1-16-3 小川町1163ビル2階A",
-    "business_status": "active",
-    "venue_type": "tea_shop",
-    "tea_focus": "specialist",
-    "tea_specialty": [],
-    "tea_genre": [
-      "black_tea"
-    ],
-    "tea_leaf_sales": null,
-    "cafe_seating": true,
-    "afternoon_tea": null,
-    "tea_education": null,
-    "tea_production": false,
-    "prepared_tea_service": null,
-    "official_website_url": null,
-    "official_instagram_url": "https://www.instagram.com/yokou.kanda/",
-    "latitude": 35.693846,
-    "longitude": 139.764711,
-    "coordinate_precision": "manual_verified",
-    "coordinate_source": "manual:gsi_map"
-  },
-  {
     "shop_id": "TSM-057",
     "canonical_name": "ヘニイズ・テラス",
     "brand_name": null,

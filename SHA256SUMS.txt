@@ -1,2 +1,2 @@
-1e9491de9e1a37dab0c806126d1d71b31623d7c00ae422cb9c6f46b7ea195e3b  release.meta.json
-e82fda0bbe6a2f42e441d789e8ae59ec60b79bd0fa370f0968013f6309dcf9f8  shops.release.json
+b4695e06dc9dfb0daa882874004ced8d58a3e6ef388f6ede9908a9ee8e39317c  release.meta.json
+26f2a8be3e5f0ba08558c690c10afc859de33051799643ef3a8e0df400af1638  shops.release.json
